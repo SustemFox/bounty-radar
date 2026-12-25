@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:12:50+00:00",
+  "generated_at": "2026-12-25T09:14:39+00:00",
   "found": 147,
   "dropped_closed": 0,
   "items": [
@@ -74,8 +74,8 @@
       "age_days": 18.5,
       "competition": 21,
       "competition_unit": "comments",
-      "score": 203.28,
-      "state": "open"
+      "score": 203.27,
+      "state": "-"
     },
     {
       "platform": "makefun",
@@ -104,8 +104,8 @@
       "age_days": 5.8,
       "competition": 20,
       "competition_unit": "comments",
-      "score": 173.97,
-      "state": "open"
+      "score": 173.96,
+      "state": "-"
     },
     {
       "platform": "jobbi",
@@ -118,8 +118,8 @@
       "age_days": 57.3,
       "competition": 0,
       "competition_unit": "comments",
-      "score": 155.13,
-      "state": "open"
+      "score": 155.12,
+      "state": "-"
     },
     {
       "platform": "superteam",
@@ -147,7 +147,7 @@
       "age_days": 23.7,
       "competition": 0,
       "competition_unit": "comments",
-      "score": 107.66,
+      "score": 107.65,
       "state": "-"
     },
     {
@@ -175,7 +175,7 @@
       "age_days": 16.6,
       "competition": 0,
       "competition_unit": "comments",
-      "score": 66.7,
+      "score": 66.69,
       "state": "-"
     },
     {
@@ -190,7 +190,7 @@
       "competition": 31,
       "competition_unit": "comments",
       "score": 62.54,
-      "state": "open"
+      "state": "-"
     },
     {
       "platform": "jobbi",
@@ -217,7 +217,7 @@
       "age_days": 12.1,
       "competition": 0,
       "competition_unit": "comments",
-      "score": 45.32,
+      "score": 45.31,
       "state": "-"
     },
     {
@@ -232,7 +232,7 @@
       "competition": 0,
       "competition_unit": "comments",
       "score": 44.26,
-      "state": "open"
+      "state": "-"
     },
     {
       "platform": "jobbi",
@@ -274,7 +274,7 @@
       "competition": 51,
       "competition_unit": "comments",
       "score": 40.23,
-      "state": "open"
+      "state": "-"
     },
     {
       "platform": "jobbi",
@@ -287,8 +287,78 @@
       "age_days": 59.8,
       "competition": 0,
       "competition_unit": "comments",
-      "score": 39.63,
-      "state": "open"
+      "score": 39.62,
+      "state": "-"
+    },
+    {
+      "platform": "jobbi",
+      "source": "IssueHunt",
+      "title": "Upload/Download Conflicts",
+      "url": "https://oss.issuehunt.io/r/shanalikhan/code-settings-sync/issues/396",
+      "usd": 80.0,
+      "currency": "USD",
+      "grade": "C",
+      "age_days": 20.2,
+      "competition": 0,
+      "competition_unit": "comments",
+      "score": 39.61,
+      "state": "-"
+    },
+    {
+      "platform": "jobbi",
+      "source": "Algora",
+      "title": "[FEATURE] share daily (week day only) jobs on twitter",
+      "url": "https://github.com/golang-cafe/job-board/issues/97",
+      "usd": 100.0,
+      "currency": "USD",
+      "grade": "B",
+      "age_days": 10.4,
+      "competition": 20,
+      "competition_unit": "comments",
+      "score": 33.91,
+      "state": "-"
+    },
+    {
+      "platform": "jobbi",
+      "source": "Opire",
+      "title": "Example: an agent framework buys a job with a seller bond and claims it when nothing arrives",
+      "url": "https://github.com/agent402-dev/agent402-toolkit/issues/26",
+      "usd": 100.0,
+      "currency": "USD",
+      "grade": "D",
+      "age_days": 16.8,
+      "competition": 0,
+      "competition_unit": "comments",
+      "score": 33.26,
+      "state": "-"
+    },
+    {
+      "platform": "jobbi",
+      "source": "IssueHunt",
+      "title": "How to safely access instance properties declared in a class component with createRef",
+      "url": "https://oss.issuehunt.io/r/piotrwitek/react-redux-typescript-guide/issues/108",
+      "usd": 40.0,
+      "currency": "USD",
+      "grade": "C",
+      "age_days": 19.9,
+      "competition": 0,
+      "competition_unit": "comments",
+      "score": 32.34,
+      "state": "-"
+    },
+    {
+      "platform": "jobbi",
+      "source": "Algora",
+      "title": "[FEATURE] automatically post jobs to linkedin \"share as a post\"",
+      "url": "https://github.com/golang-cafe/job-board/issues/91",
+      "usd": 100.0,
+      "currency": "USD",
+      "grade": "B",
+      "age_days": 10.4,
+      "competition": 19,
+      "competition_unit": "comments",
+      "score": 31.83,
+      "state": "-"
     }
   ]
 }
