@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:23:22+00:00",
+  "generated_at": "2026-12-27T13:33:39+00:00",
   "found": 139,
   "dropped_closed": 1,
   "items": [
@@ -14,7 +14,7 @@
       "age_days": null,
       "competition": 0,
       "competition_unit": "n/a",
-      "deadline_in_days": 16.4,
+      "deadline_in_days": 15.4,
       "score": 601.04,
       "state": "-"
     },
@@ -29,7 +29,7 @@
       "age_days": null,
       "competition": 0,
       "competition_unit": "n/a",
-      "deadline_in_days": 2.1,
+      "deadline_in_days": 1.1,
       "score": 268.79,
       "state": "-"
     },
@@ -44,7 +44,7 @@
       "age_days": null,
       "competition": 0,
       "competition_unit": "n/a",
-      "deadline_in_days": 9.1,
+      "deadline_in_days": 8.1,
       "score": 268.79,
       "state": "-"
     },
@@ -59,7 +59,7 @@
       "age_days": null,
       "competition": 0,
       "competition_unit": "n/a",
-      "deadline_in_days": 24.2,
+      "deadline_in_days": 23.1,
       "score": 268.79,
       "state": "-"
     },
@@ -71,11 +71,27 @@
       "usd": 10000.0,
       "currency": "USD",
       "grade": "B",
-      "age_days": 0.1,
+      "age_days": 1.1,
       "competition": 22,
       "competition_unit": "comments",
-      "score": 267.95,
+      "score": 263.49,
       "state": "open"
+    },
+    {
+      "platform": "makefun",
+      "source": "make.fun",
+      "title": "Rego in JavaScript desk round: Friday 25 December 2026",
+      "url": "https://make.fun/bounty/desk-spec-rego-20261225",
+      "usd": 250,
+      "currency": "USDC",
+      "grade": "-",
+      "age_days": 0.0,
+      "competition": 57,
+      "competition_unit": "entries",
+      "deadline_in_days": 4.9,
+      "per_entry_usd": 4.39,
+      "score": 195.46,
+      "state": "-"
     },
     {
       "platform": "jobbi",
@@ -85,10 +101,10 @@
       "usd": 21000.0,
       "currency": "USD",
       "grade": "B",
-      "age_days": 7.0,
+      "age_days": 8.0,
       "competition": 20,
       "competition_unit": "comments",
-      "score": 170.6,
+      "score": 167.76,
       "state": "open"
     },
     {
@@ -99,10 +115,10 @@
       "usd": 5000.0,
       "currency": "USD",
       "grade": "C",
-      "age_days": 58.5,
+      "age_days": 59.5,
       "competition": 0,
       "competition_unit": "comments",
-      "score": 152.12,
+      "score": 149.59,
       "state": "open"
     },
     {
@@ -116,7 +132,7 @@
       "age_days": null,
       "competition": 0,
       "competition_unit": "n/a",
-      "deadline_in_days": 1.1,
+      "deadline_in_days": 0.1,
       "score": 147.22,
       "state": "-"
     },
@@ -128,10 +144,10 @@
       "usd": 266.0,
       "currency": "USD",
       "grade": "C",
-      "age_days": 24.9,
+      "age_days": 25.9,
       "competition": 0,
       "competition_unit": "comments",
-      "score": 105.57,
+      "score": 103.81,
       "state": "-"
     },
     {
@@ -142,24 +158,10 @@
       "usd": 200.0,
       "currency": "USD",
       "grade": "C",
-      "age_days": 0.4,
+      "age_days": 1.4,
       "competition": 0,
       "competition_unit": "comments",
-      "score": 100.18,
-      "state": "-"
-    },
-    {
-      "platform": "jobbi",
-      "source": "IssueHunt",
-      "title": "Considering disabled extensions",
-      "url": "https://oss.issuehunt.io/r/shanalikhan/code-settings-sync/issues/143",
-      "usd": 120.0,
-      "currency": "USD",
-      "grade": "C",
-      "age_days": 0.4,
-      "competition": 0,
-      "competition_unit": "comments",
-      "score": 67.48,
+      "score": 98.51,
       "state": "-"
     },
     {
@@ -170,10 +172,24 @@
       "usd": 120.0,
       "currency": "USD",
       "grade": "C",
-      "age_days": 1.6,
+      "age_days": 0.6,
       "competition": 0,
       "competition_unit": "comments",
-      "score": 66.11,
+      "score": 67.24,
+      "state": "-"
+    },
+    {
+      "platform": "jobbi",
+      "source": "IssueHunt",
+      "title": "Considering disabled extensions",
+      "url": "https://oss.issuehunt.io/r/shanalikhan/code-settings-sync/issues/143",
+      "usd": 120.0,
+      "currency": "USD",
+      "grade": "C",
+      "age_days": 1.4,
+      "competition": 0,
+      "competition_unit": "comments",
+      "score": 66.35,
       "state": "-"
     },
     {
@@ -184,10 +200,10 @@
       "usd": 80.0,
       "currency": "USD",
       "grade": "C",
-      "age_days": 17.8,
+      "age_days": 18.8,
       "competition": 0,
       "competition_unit": "comments",
-      "score": 65.4,
+      "score": 64.31,
       "state": "-"
     },
     {
@@ -198,10 +214,10 @@
       "usd": 600.0,
       "currency": "USD",
       "grade": "B",
-      "age_days": 2.5,
+      "age_days": 3.5,
       "competition": 31,
       "competition_unit": "comments",
-      "score": 61.33,
+      "score": 60.31,
       "state": "open"
     },
     {
@@ -212,10 +228,10 @@
       "usd": 90.0,
       "currency": "USD",
       "grade": "C",
-      "age_days": 6.0,
+      "age_days": 7.0,
       "competition": 0,
       "competition_unit": "comments",
-      "score": 61.17,
+      "score": 60.15,
       "state": "-"
     },
     {
@@ -226,10 +242,10 @@
       "usd": 80.0,
       "currency": "USD",
       "grade": "C",
-      "age_days": 13.3,
+      "age_days": 14.3,
       "competition": 0,
       "competition_unit": "comments",
-      "score": 44.44,
+      "score": 43.7,
       "state": "-"
     },
     {
@@ -240,10 +256,10 @@
       "usd": 250.0,
       "currency": "USD",
       "grade": "C",
-      "age_days": 48.9,
+      "age_days": 49.9,
       "competition": 0,
       "competition_unit": "comments",
-      "score": 43.4,
+      "score": 42.68,
       "state": "open"
     },
     {
@@ -254,10 +270,10 @@
       "usd": 500.0,
       "currency": "USDC",
       "grade": "C",
-      "age_days": 84.1,
+      "age_days": 85.1,
       "competition": 0,
       "competition_unit": "comments",
-      "score": 43.19,
+      "score": 42.47,
       "state": "-"
     },
     {
@@ -268,10 +284,10 @@
       "usd": 100.0,
       "currency": "USD",
       "grade": "C",
-      "age_days": 21.8,
+      "age_days": 22.8,
       "competition": 0,
       "competition_unit": "comments",
-      "score": 43.1,
+      "score": 42.38,
       "state": "-"
     },
     {
@@ -282,10 +298,10 @@
       "usd": 600.0,
       "currency": "USD",
       "grade": "B",
-      "age_days": 6.0,
+      "age_days": 7.0,
       "competition": 51,
       "competition_unit": "comments",
-      "score": 39.45,
+      "score": 38.79,
       "state": "open"
     },
     {
@@ -296,10 +312,10 @@
       "usd": 300.0,
       "currency": "USD",
       "grade": "C",
-      "age_days": 61.0,
+      "age_days": 62.0,
       "competition": 0,
       "competition_unit": "comments",
-      "score": 38.86,
+      "score": 38.21,
       "state": "open"
     },
     {
@@ -310,10 +326,10 @@
       "usd": 80.0,
       "currency": "USD",
       "grade": "C",
-      "age_days": 21.4,
+      "age_days": 22.4,
       "competition": 0,
       "competition_unit": "comments",
-      "score": 38.84,
+      "score": 38.2,
       "state": "-"
     },
     {
@@ -324,10 +340,10 @@
       "usd": 100.0,
       "currency": "USD",
       "grade": "B",
-      "age_days": 11.6,
+      "age_days": 12.6,
       "competition": 20,
       "competition_unit": "comments",
-      "score": 33.26,
+      "score": 32.7,
       "state": "open"
     },
     {
@@ -338,25 +354,11 @@
       "usd": 40.0,
       "currency": "USD",
       "grade": "C",
-      "age_days": 21.1,
+      "age_days": 22.1,
       "competition": 0,
       "competition_unit": "comments",
-      "score": 31.72,
+      "score": 31.19,
       "state": "-"
-    },
-    {
-      "platform": "jobbi",
-      "source": "Algora",
-      "title": "[FEATURE] automatically post jobs to linkedin \"share as a post\"",
-      "url": "https://github.com/golang-cafe/job-board/issues/91",
-      "usd": 100.0,
-      "currency": "USD",
-      "grade": "B",
-      "age_days": 11.6,
-      "competition": 19,
-      "competition_unit": "comments",
-      "score": 31.21,
-      "state": "open"
     }
   ]
 }
