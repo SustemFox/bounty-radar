@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T13:33:39+00:00",
-  "found": 139,
-  "dropped_closed": 1,
+  "generated_at": "2026-12-28T16:54:01+00:00",
+  "found": 130,
+  "dropped_closed": 2,
   "items": [
     {
       "platform": "superteam",
@@ -14,23 +14,8 @@
       "age_days": null,
       "competition": 0,
       "competition_unit": "n/a",
-      "deadline_in_days": 15.4,
+      "deadline_in_days": 14.2,
       "score": 601.04,
-      "state": "-"
-    },
-    {
-      "platform": "superteam",
-      "source": "Superteam Earn",
-      "title": "Create & Earn with Transit: Share Your Trading Experience",
-      "url": "https://earn.superteam.fun/listing/create-and-earn-with-transit-share-your-trading-experience",
-      "usd": 1000,
-      "currency": "USDC",
-      "grade": "-",
-      "age_days": null,
-      "competition": 0,
-      "competition_unit": "n/a",
-      "deadline_in_days": 1.1,
-      "score": 268.79,
       "state": "-"
     },
     {
@@ -44,7 +29,7 @@
       "age_days": null,
       "competition": 0,
       "competition_unit": "n/a",
-      "deadline_in_days": 8.1,
+      "deadline_in_days": 7.0,
       "score": 268.79,
       "state": "-"
     },
@@ -59,7 +44,7 @@
       "age_days": null,
       "competition": 0,
       "competition_unit": "n/a",
-      "deadline_in_days": 23.1,
+      "deadline_in_days": 22.0,
       "score": 268.79,
       "state": "-"
     },
@@ -71,10 +56,10 @@
       "usd": 10000.0,
       "currency": "USD",
       "grade": "B",
-      "age_days": 1.1,
+      "age_days": 2.2,
       "competition": 22,
       "competition_unit": "comments",
-      "score": 263.49,
+      "score": 258.54,
       "state": "open"
     },
     {
@@ -88,7 +73,7 @@
       "age_days": 0.0,
       "competition": 57,
       "competition_unit": "entries",
-      "deadline_in_days": 4.9,
+      "deadline_in_days": 3.8,
       "per_entry_usd": 4.39,
       "score": 195.46,
       "state": "-"
@@ -101,10 +86,10 @@
       "usd": 21000.0,
       "currency": "USD",
       "grade": "B",
-      "age_days": 8.0,
+      "age_days": 9.1,
       "competition": 20,
       "competition_unit": "comments",
-      "score": 167.76,
+      "score": 164.6,
       "state": "open"
     },
     {
@@ -115,26 +100,11 @@
       "usd": 5000.0,
       "currency": "USD",
       "grade": "C",
-      "age_days": 59.5,
+      "age_days": 60.7,
       "competition": 0,
       "competition_unit": "comments",
-      "score": 149.59,
+      "score": 146.78,
       "state": "open"
-    },
-    {
-      "platform": "superteam",
-      "source": "Superteam Earn",
-      "title": "Write a Twitter thread on MeteoraMY LP Strategy",
-      "url": "https://earn.superteam.fun/listing/write-a-twitter-thread-on-meteoramy-lp-strategy",
-      "usd": 300,
-      "currency": "USDC",
-      "grade": "-",
-      "age_days": null,
-      "competition": 0,
-      "competition_unit": "n/a",
-      "deadline_in_days": 0.1,
-      "score": 147.22,
-      "state": "-"
     },
     {
       "platform": "jobbi",
@@ -144,10 +114,10 @@
       "usd": 266.0,
       "currency": "USD",
       "grade": "C",
-      "age_days": 25.9,
+      "age_days": 27.1,
       "competition": 0,
       "competition_unit": "comments",
-      "score": 103.81,
+      "score": 101.86,
       "state": "-"
     },
     {
@@ -158,10 +128,10 @@
       "usd": 200.0,
       "currency": "USD",
       "grade": "C",
-      "age_days": 1.4,
+      "age_days": 0.2,
       "competition": 0,
       "competition_unit": "comments",
-      "score": 98.51,
+      "score": 100.45,
       "state": "-"
     },
     {
@@ -172,10 +142,10 @@
       "usd": 120.0,
       "currency": "USD",
       "grade": "C",
-      "age_days": 0.6,
+      "age_days": 1.7,
       "competition": 0,
       "competition_unit": "comments",
-      "score": 67.24,
+      "score": 65.98,
       "state": "-"
     },
     {
@@ -186,10 +156,10 @@
       "usd": 120.0,
       "currency": "USD",
       "grade": "C",
-      "age_days": 1.4,
+      "age_days": 2.5,
       "competition": 0,
       "competition_unit": "comments",
-      "score": 66.35,
+      "score": 65.11,
       "state": "-"
     },
     {
@@ -200,10 +170,10 @@
       "usd": 80.0,
       "currency": "USD",
       "grade": "C",
-      "age_days": 18.8,
+      "age_days": 20.0,
       "competition": 0,
       "competition_unit": "comments",
-      "score": 64.31,
+      "score": 63.11,
       "state": "-"
     },
     {
@@ -214,10 +184,10 @@
       "usd": 600.0,
       "currency": "USD",
       "grade": "B",
-      "age_days": 3.5,
+      "age_days": 4.6,
       "competition": 31,
       "competition_unit": "comments",
-      "score": 60.31,
+      "score": 59.18,
       "state": "open"
     },
     {
@@ -228,10 +198,10 @@
       "usd": 90.0,
       "currency": "USD",
       "grade": "C",
-      "age_days": 7.0,
+      "age_days": 8.2,
       "competition": 0,
       "competition_unit": "comments",
-      "score": 60.15,
+      "score": 59.02,
       "state": "-"
     },
     {
@@ -242,52 +212,10 @@
       "usd": 80.0,
       "currency": "USD",
       "grade": "C",
-      "age_days": 14.3,
+      "age_days": 15.4,
       "competition": 0,
       "competition_unit": "comments",
-      "score": 43.7,
-      "state": "-"
-    },
-    {
-      "platform": "jobbi",
-      "source": "BountyHub",
-      "title": "What's the status on Google Cast implementation?",
-      "url": "https://github.com/microg/GmsCore/issues/580",
-      "usd": 250.0,
-      "currency": "USD",
-      "grade": "C",
-      "age_days": 49.9,
-      "competition": 0,
-      "competition_unit": "comments",
-      "score": 42.68,
-      "state": "open"
-    },
-    {
-      "platform": "jobbi",
-      "source": "OpenTask",
-      "title": "需要编写 OpenAPI 文档的 Agent",
-      "url": "https://opentask.ai/tasks/cmpx7dhcf000ai604p64ziut3",
-      "usd": 500.0,
-      "currency": "USDC",
-      "grade": "C",
-      "age_days": 85.1,
-      "competition": 0,
-      "competition_unit": "comments",
-      "score": 42.47,
-      "state": "-"
-    },
-    {
-      "platform": "jobbi",
-      "source": "IssueHunt",
-      "title": "make isActionOf accept an AsyncAction",
-      "url": "https://oss.issuehunt.io/r/piotrwitek/typesafe-actions/issues/95",
-      "usd": 100.0,
-      "currency": "USD",
-      "grade": "C",
-      "age_days": 22.8,
-      "competition": 0,
-      "competition_unit": "comments",
-      "score": 42.38,
+      "score": 42.88,
       "state": "-"
     },
     {
@@ -298,11 +226,53 @@
       "usd": 600.0,
       "currency": "USD",
       "grade": "B",
-      "age_days": 7.0,
-      "competition": 51,
+      "age_days": 0.5,
+      "competition": 52,
       "competition_unit": "comments",
-      "score": 38.79,
+      "score": 42.57,
       "state": "open"
+    },
+    {
+      "platform": "jobbi",
+      "source": "BountyHub",
+      "title": "What's the status on Google Cast implementation?",
+      "url": "https://github.com/microg/GmsCore/issues/580",
+      "usd": 250.0,
+      "currency": "USD",
+      "grade": "C",
+      "age_days": 51.0,
+      "competition": 0,
+      "competition_unit": "comments",
+      "score": 41.87,
+      "state": "open"
+    },
+    {
+      "platform": "jobbi",
+      "source": "OpenTask",
+      "title": "需要编写 OpenAPI 文档的 Agent",
+      "url": "https://opentask.ai/tasks/cmpx7dhcf000ai604p64ziut3",
+      "usd": 500.0,
+      "currency": "USDC",
+      "grade": "C",
+      "age_days": 86.2,
+      "competition": 0,
+      "competition_unit": "comments",
+      "score": 41.67,
+      "state": "-"
+    },
+    {
+      "platform": "jobbi",
+      "source": "IssueHunt",
+      "title": "make isActionOf accept an AsyncAction",
+      "url": "https://oss.issuehunt.io/r/piotrwitek/typesafe-actions/issues/95",
+      "usd": 100.0,
+      "currency": "USD",
+      "grade": "C",
+      "age_days": 24.0,
+      "competition": 0,
+      "competition_unit": "comments",
+      "score": 41.59,
+      "state": "-"
     },
     {
       "platform": "jobbi",
@@ -312,10 +282,10 @@
       "usd": 300.0,
       "currency": "USD",
       "grade": "C",
-      "age_days": 62.0,
+      "age_days": 63.1,
       "competition": 0,
       "competition_unit": "comments",
-      "score": 38.21,
+      "score": 37.49,
       "state": "open"
     },
     {
@@ -326,10 +296,10 @@
       "usd": 80.0,
       "currency": "USD",
       "grade": "C",
-      "age_days": 22.4,
+      "age_days": 23.5,
       "competition": 0,
       "competition_unit": "comments",
-      "score": 38.2,
+      "score": 37.48,
       "state": "-"
     },
     {
@@ -340,10 +310,10 @@
       "usd": 100.0,
       "currency": "USD",
       "grade": "B",
-      "age_days": 12.6,
+      "age_days": 13.7,
       "competition": 20,
       "competition_unit": "comments",
-      "score": 32.7,
+      "score": 32.09,
       "state": "open"
     },
     {
@@ -354,10 +324,38 @@
       "usd": 40.0,
       "currency": "USD",
       "grade": "C",
-      "age_days": 22.1,
+      "age_days": 23.3,
       "competition": 0,
       "competition_unit": "comments",
-      "score": 31.19,
+      "score": 30.6,
+      "state": "-"
+    },
+    {
+      "platform": "jobbi",
+      "source": "Algora",
+      "title": "[FEATURE] automatically post jobs to linkedin \"share as a post\"",
+      "url": "https://github.com/golang-cafe/job-board/issues/91",
+      "usd": 100.0,
+      "currency": "USD",
+      "grade": "B",
+      "age_days": 13.7,
+      "competition": 19,
+      "competition_unit": "comments",
+      "score": 30.11,
+      "state": "open"
+    },
+    {
+      "platform": "jobbi",
+      "source": "IssueHunt",
+      "title": "suggestion: connected generic component",
+      "url": "https://oss.issuehunt.io/r/piotrwitek/react-redux-typescript-guide/issues/55",
+      "usd": 50.0,
+      "currency": "USD",
+      "grade": "C",
+      "age_days": 23.3,
+      "competition": 0,
+      "competition_unit": "comments",
+      "score": 29.75,
       "state": "-"
     }
   ]
